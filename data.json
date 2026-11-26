@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-11-18T14:46:10.209Z",
+  "lastUpdate": "2026-11-26T13:36:52.395Z",
   "apps": [
     {
       "id": "mykids",
@@ -251,41 +251,41 @@
       "id": "mysteries",
       "name": "Mysteries",
       "orderId": 9,
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b9/81/71/b9817119-f08c-9d32-055e-416d13bfa145/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/35/da/2735dadd-1813-3e9b-db17-135b7b871f97/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "stores": [
         {
           "id": "ms-store",
           "name": "Microsoft Store",
-          "version": "1.7.1",
-          "lastUpdateDate": "04/11/2026",
+          "version": "1.7.2",
+          "lastUpdateDate": "23/11/2026",
           "url": "https://apps.microsoft.com/detail/xp8ccn2wn0bm7f"
         },
         {
           "id": "google-play",
           "name": "Google Play",
-          "version": "1.7.1",
-          "lastUpdateDate": "03/11/2026",
+          "version": "1.7.2",
+          "lastUpdateDate": "20/11/2026",
           "url": "https://play.google.com/store/apps/details?id=com.kidsandus.myway.my.pro"
         },
         {
           "id": "app-store-ios",
           "name": "App Store iOS",
-          "version": "1.7.1",
-          "lastUpdateDate": "04/11/2026",
+          "version": "1.7.2",
+          "lastUpdateDate": "24/11/2026",
           "url": "https://apps.apple.com/app/id6756563027"
         },
         {
           "id": "app-store-macos",
           "name": "App Store macOS",
-          "version": "1.7.1",
-          "lastUpdateDate": "04/11/2026",
+          "version": "1.7.2",
+          "lastUpdateDate": "24/11/2026",
           "url": "https://apps.apple.com/app/id6756563027"
         },
         {
           "id": "appgallery",
           "name": "Huawei AppGallery",
-          "version": "1.7.1",
-          "lastUpdateDate": "05/11/2026",
+          "version": "1.7.2",
+          "lastUpdateDate": "24/11/2026",
           "url": "https://appgallery.huawei.com/app/C116404975"
         }
       ]
