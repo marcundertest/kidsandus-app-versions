@@ -1,24 +1,24 @@
 {
-  "lastUpdate": "2026-11-26T13:36:52.395Z",
+  "lastUpdate": "2026-12-03T14:42:29.400Z",
   "apps": [
     {
       "id": "mykids",
       "name": "MyKids",
       "orderId": 1,
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/53/d0/eb/53d0ebd6-1041-044a-db6a-7406fcaca7c1/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/7b/7d/4f7b7da2-eb8e-833a-841f-1d94005117b6/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "stores": [
         {
           "id": "google-play",
           "name": "Google Play",
-          "version": "1.6.0",
-          "lastUpdateDate": "29/10/2026",
+          "version": "1.7.0",
+          "lastUpdateDate": "25/11/2026",
           "url": "https://play.google.com/store/apps/details?id=es.kidsandus.mykids"
         },
         {
           "id": "app-store-ios",
           "name": "App Store iOS",
-          "version": "1.6.0",
-          "lastUpdateDate": "10/11/2026",
+          "version": "1.7.0",
+          "lastUpdateDate": "02/12/2026",
           "url": "https://apps.apple.com/app/id1435773819"
         }
       ]
@@ -27,20 +27,20 @@
       "id": "mykids-kute",
       "name": "MyKids KUTE",
       "orderId": 2,
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9a/e9/64/9ae9647f-2d64-dd24-2e75-9471799ddf8f/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e9/9b/70/e99b70c5-5049-991c-06cb-029666c5d2d1/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "stores": [
         {
           "id": "google-play",
           "name": "Google Play",
-          "version": "2.3.0",
-          "lastUpdateDate": "29/10/2026",
+          "version": "2.4.0",
+          "lastUpdateDate": "25/11/2026",
           "url": "https://play.google.com/store/apps/details?id=com.kidsandus.mykidskute"
         },
         {
           "id": "app-store-ios",
           "name": "App Store iOS",
-          "version": "2.3.0",
-          "lastUpdateDate": "10/11/2026",
+          "version": "2.4.0",
+          "lastUpdateDate": "02/12/2026",
           "url": "https://apps.apple.com/app/id6759554484"
         }
       ]
@@ -165,7 +165,7 @@
       "id": "animal-planet",
       "name": "Animal Planet",
       "orderId": 7,
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2a/36/34/2a36349b-23f2-2ec4-6f6d-21df22b0009b/PlayerIcon.png/512x512bb.png",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8f/a1/7b/8fa17bae-5518-6ba2-fd70-d4cc3679d401/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "stores": [
         {
           "id": "ms-store",
@@ -294,20 +294,20 @@
       "id": "tt-homed-in",
       "name": "T&T Homed In",
       "orderId": 10,
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5b/34/99/5b349962-32b0-a39a-c21c-b754e577d969/AppIcon-0-0-1x_U007emarketing-0-11-0-P3-85-220.png/512x512bb.jpg",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/8e/e9/1f8ee929-79cf-0f2a-a07d-19df6cbbb780/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/512x512bb.jpg",
       "stores": [
         {
           "id": "google-play",
           "name": "Google Play",
-          "version": "12.0.0",
-          "lastUpdateDate": "28/07/2026",
+          "version": "13.0.0",
+          "lastUpdateDate": "26/11/2026",
           "url": "https://play.google.com/store/apps/details?id=air.TandTHomedIn"
         },
         {
           "id": "app-store-ios",
           "name": "App Store iOS",
-          "version": "12.0.0",
-          "lastUpdateDate": "05/08/2026",
+          "version": "13.0.0",
+          "lastUpdateDate": "28/11/2026",
           "url": "https://apps.apple.com/app/id1087825783"
         }
       ]
